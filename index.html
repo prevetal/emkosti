@@ -33,6 +33,23 @@
 		<link rel="stylesheet" href="css/swiper.css">
 		<link rel="stylesheet" href="css/fancybox.css">
 		<link rel="stylesheet" href="css/styles.css">
+
+		<script>
+			const rootElement = document.documentElement;
+			const baseWidth = 1200;
+
+			function applyZoomToRoot() {
+				const viewportWidth = window.innerWidth;
+				if (viewportWidth > baseWidth) {
+					const zoomFactor = viewportWidth / baseWidth;
+					rootElement.style.zoom = zoomFactor;
+				} else {
+					rootElement.style.zoom = '';
+				}
+			}
+			applyZoomToRoot();
+			window.addEventListener('resize', applyZoomToRoot);
+		</script>
 	</head>
 
 	<body>
