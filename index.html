@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+		<!-- Adapting the page for mobile devices -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+		<!-- Prohibition of phone number recognition -->
+		<meta name="format-detection" content="telephone=no">
+		<meta name="SKYPE_TOOLBAR" content ="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+
+		<!-- Page title -->
+		<title>Заголовок страницы</title>
+
+		<!-- Meta description -->
+		<meta name="description" content="">
+
+		<!-- Meta Keywords -->
+		<meta name="keywords" content="">
+
+		<!-- Changing the color of the mobile browser panel -->
+		<meta name="msapplication-TileColor" content="#27231F">
+		<meta name="theme-color" content="#27231F">
+
+		<!-- Connecting fonts from Google -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+
+		<!-- Connecting style files -->
+		<link rel="stylesheet" href="css/swiper-bundle.min.css">
+		<link rel="stylesheet" href="css/swiper.css">
+		<link rel="stylesheet" href="css/fancybox.css">
+		<link rel="stylesheet" href="css/styles.css">
+	</head>
+
+	<body>
+		<div class="wrap">
+			<div class="main">
+				<header>
+					<div class="cont">
+						<div class="logo">
+							<img src="images/logo.png" alt="">
+						</div>
+
+						<div class="location">
+							<svg class="icon"><use xlink:href="images/sprite.svg#ic_location"></use></svg>
+							<span>Москва и МО</span>
+						</div>
+
+						<nav class="menu">
+							<div class="menu_item">
+								<button class="btn scroll_btn" data-anchor="products">Каталог</button>
+							</div>
+
+							<div class="menu_item">
+								<button class="btn scroll_btn" data-anchor="why_we">Ваши выгоды</button>
+							</div>
+
+							<div class="menu_item">
+								<button class="btn scroll_btn" data-anchor="steps">Процесс</button>
+							</div>
+
+							<div class="menu_item">
+								<button class="btn scroll_btn" data-anchor="all_in_one">Доп. услуги</button>
+							</div>
+
+							<div class="menu_item">
+								<button class="btn scroll_btn" data-anchor="our_responsibility">Гарантии</button>
+							</div>
+
+							<div class="menu_item">
+								<button class="btn scroll_btn" data-anchor="get_price">Контакты</button>
+							</div>
+						</nav>
+
+						<div class="contacts">
+							<div class="phone">
+								<a href="tel:+7 995 909 85 41">+7 995 909 85 41</a>
+							</div>
+
+							<div class="messengers">
+								<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
+								</a>
+
+								<a href="/" target="_blank" rel="noopener nofollow" class="whatsapp_link">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_whatsapp"></use></svg>
+								</a>
+							</div>
+						</div>
+					</div>
+				</header>
+
+
+				<section class="mob_header">
+					<div class="cont row">
+						<div class="logo">
+							<img src="images/logo.svg" alt="">
+						</div>
+
+						<button class="mob_menu_btn">
+							<span></span>
+						</button>
+					</div>
+				</section>
+
+
+				<section class="first_section">
+					<div class="cont">
+						<div class="data">
+							<div class="title">
+								Получите в своем загородном доме
+								<span>удобство как</span>
+								<span>в квартире</span>
+							</div>
+
+							<div class="desc">
+								<div class="icon">
+									<svg><use xlink:href="images/sprite.svg#ic_check"></use></svg>
+								</div>
+
+								<div>Установим септик под ключ</div>
+							</div>
+
+							<picture class="one_day">
+								<img src="images/one_day.svg" alt="" loading="lazy">
+							</picture>
+
+							<div class="get_calc">
+								<div class="info">
+									<div>За 3 вопроса <span>узнайте стоимость</span> септика для вас</div>
+
+									<div class="consult">Или получите <button class="btn modal_btn" data-modal="consult_modal">бесплатную консультацию</button></div>
+								</div>
+
+								<button class="calc_btn modal_btn" data-modal="calc_modal">
+									<span>Рассчитать<br> стоимость</span>
+
+									<span class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+									</span>
+								</button>
+							</div>
+						</div>
+
+						<div class="advantages">
+							<div>
+								<div class="icon">
+									<svg><use xlink:href="images/sprite.svg#ic_advantage1"></use></svg>
+								</div>
+
+								<div>Выезжаем на монтаж<br> <b>на следующий день</b></div>
+							</div>
+
+							<div>
+								<div class="icon">
+									<svg><use xlink:href="images/sprite.svg#ic_advantage2"></use></svg>
+								</div>
+
+								<div>Фиксируем смету в договоре<br> <b>— цена не меняется</b></div>
+							</div>
+
+							<div>
+								<div class="icon">
+									<svg><use xlink:href="images/sprite.svg#ic_advantage3"></use></svg>
+								</div>
+
+								<div>Гарантия на работы<br> <b>1 год</b></div>
+							</div>
+						</div>
+
+						<div class="count">
+							<div class="val">1500+</div>
+
+							<div class="desc"><b>семей</b> уже наслаждаются комфортом без проблем с канализацией</div>
+						</div>
+					</div>
+
+					<div class="bg_advantages"></div>
+
+					<div class="blur"></div>
+
+					<div class="bottom_gradient"></div>
+
+					<picture class="clouds_image">
+						<img src="images/first_section_clouds_image.png" alt="" loading="lazy">
+					</picture>
+
+					<picture class="bottom_image">
+						<img src="images/first_section_bottom_image.png" alt="" loading="lazy">
+					</picture>
+				</section>
+
+
+				<section class="overpaying">
+					<div class="cont">
+						<picture class="image">
+							<img src="images/overpaying_img.jpg" alt="" loading="lazy">
+						</picture>
+
+						<div class="data">
+							<div class="title"><span>Как не переплатить в два раза за септик</span> и избежать ремонта через 1 сезон</div>
+
+							<div class="review">
+								<div class="head">
+									<picture class="photo">
+										<img src="images/overpaying_review_photo.jpg" alt="" loading="lazy" class="cover">
+									</picture>
+
+									<div>История нашей клиентки:</div>
+								</div>
+
+								<div class="text">
+									<p>«Летом предыдущие подрядчики поставили легкий септик — работал отлично. Зимой клиентка не жила на даче. <span>Весной вода поднялась, корпус сдавило, система встала.</span></p>
+
+									<p>Через год вернулась к нам за правильной установкой. В итоге заплатила в два раза больше»</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="why_happend">
+							<div class="title">Почему так происходит у других:</div>
+
+							<div class="items">
+								<div>
+									<div class="name">Продают то, что<br> выгоднее продать</div>
+
+									<div class="desc">Легкий септик дешевле в закупке, больше заработок. Что будет через сезон — не их проблема.</div>
+								</div>
+
+								<div>
+									<div class="name">Не разбираются<br> в грунтах</div>
+
+									<div class="desc">Ставят один септик везде — на песке и на глине одинаково.</div>
+								</div>
+
+								<div>
+									<div class="name">Экономят на<br> «невидимых» работах</div>
+
+									<div class="desc">пропускают якорение, делают тонкую<br> подсыпку.</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="overpay">
+							<div class="title">Почему<br> с нами выне <span>переплатите</span></div>
+
+							<div class="items">
+								<div>
+									<div class="name">Не продаем неподходящее решение</div>
+
+									<div class="desc">Лучше потерять одну продажу, чем испортить репутацию.</div>
+								</div>
+
+								<div>
+									<div class="name">Подбираем материал под ваш грунт</div>
+
+									<div class="desc">для песков — полиэтилен, для глин —  усиленные корпуса и обязательное якорение.</div>
+								</div>
+
+								<div>
+									<div class="name">Фиксируем правильную технологию в договоре</div>
+
+									<div class="desc">без права на «экономию» во время работ.</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="ellipse ellipse1"></div>
+					<div class="ellipse ellipse2"></div>
+					<div class="ellipse ellipse3"></div>
+					<div class="ellipse ellipse4"></div>
+					<div class="ellipse ellipse5"></div>
+				</section>
+
+
+				<section class="products" id="products">
+					<div class="cont">
+						<div class="block_head small_m center">
+							<div class="title"><b>Выберите септик</b><br> под ваши потребности</div>
+						</div>
+
+						<div class="grid_row">
+							<div class="product">
+								<picture class="thumb">
+									<img src="images/product_thumb.png" alt="" loading="lazy">
+								</picture>
+
+								<div class="name">ТОПАЗ-5</div>
+
+								<div class="count">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_user"></use></svg>
+									<span>4-5 человек</span>
+								</div>
+
+								<div class="features">
+									<div>
+										<div class="label">Кому подходит:</div>
+
+										<div class="val">Постоянное проживание, стандартные условия</div>
+									</div>
+
+									<div>
+										<div class="label">Особенность:</div>
+
+										<div class="val">45% клиентов выбирают эту модель</div>
+									</div>
+								</div>
+
+								<div class="price">
+									<div class="equipment">
+										<div class="val">149 700 ₽</div>
+										<div class="exp">оборудование</div>
+									</div>
+
+									<div class="full">
+										<div class="val">от 183 000 ₽</div>
+										<div class="exp">под ключ</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="product">
+								<picture class="thumb">
+									<img src="images/product_thumb.png" alt="" loading="lazy">
+								</picture>
+
+								<div class="name">ТОПАЗ-5</div>
+
+								<div class="count">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_user"></use></svg>
+									<span>4-5 человек</span>
+								</div>
+
+								<div class="features">
+									<div>
+										<div class="label">Кому подходит:</div>
+
+										<div class="val">Постоянное проживание, стандартные условия</div>
+									</div>
+
+									<div>
+										<div class="label">Особенность:</div>
+
+										<div class="val">45% клиентов выбирают эту модель</div>
+									</div>
+								</div>
+
+								<div class="price">
+									<div class="equipment">
+										<div class="val">149 700 ₽</div>
+										<div class="exp">оборудование</div>
+									</div>
+
+									<div class="full">
+										<div class="val">от 183 000 ₽</div>
+										<div class="exp">под ключ</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="product">
+								<picture class="thumb">
+									<img src="images/product_thumb.png" alt="" loading="lazy">
+								</picture>
+
+								<div class="name">ТОПАЗ-5</div>
+
+								<div class="count">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_user"></use></svg>
+									<span>4-5 человек</span>
+								</div>
+
+								<div class="features">
+									<div>
+										<div class="label">Кому подходит:</div>
+
+										<div class="val">Постоянное проживание, стандартные условия</div>
+									</div>
+
+									<div>
+										<div class="label">Особенность:</div>
+
+										<div class="val">45% клиентов выбирают эту модель</div>
+									</div>
+								</div>
+
+								<div class="price">
+									<div class="equipment">
+										<div class="val">149 700 ₽</div>
+										<div class="exp">оборудование</div>
+									</div>
+
+									<div class="full">
+										<div class="val">от 183 000 ₽</div>
+										<div class="exp">под ключ</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="product">
+								<picture class="thumb">
+									<img src="images/product_thumb.png" alt="" loading="lazy">
+								</picture>
+
+								<div class="name">ТОПАЗ-5</div>
+
+								<div class="count">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_user"></use></svg>
+									<span>4-5 человек</span>
+								</div>
+
+								<div class="features">
+									<div>
+										<div class="label">Кому подходит:</div>
+
+										<div class="val">Постоянное проживание, стандартные условия</div>
+									</div>
+
+									<div>
+										<div class="label">Особенность:</div>
+
+										<div class="val">45% клиентов выбирают эту модель</div>
+									</div>
+								</div>
+
+								<div class="price">
+									<div class="equipment">
+										<div class="val">149 700 ₽</div>
+										<div class="exp">оборудование</div>
+									</div>
+
+									<div class="full">
+										<div class="val">от 183 000 ₽</div>
+										<div class="exp">под ключ</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+
+						<div class="bottom_info">
+							<div class="total_price">
+								<div class="title"><b>Итоговая стоимость фиксируется в договоре</b> после выезда инженера</div>
+
+								<div class="lock">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_lock"></use></svg>
+									<span>Цена по смете не меняется</span>
+								</div>
+
+								<picture class="image">
+									<img src="images/products_bottom_info_img.png" alt="" loading="lazy">
+								</picture>
+							</div>
+
+							<div class="get_calc">
+								<div class="title"><b>Получите расчет</b> для вашего участка</div>
+
+								<button class="btn modal_btn" data-modal="calc_modal">
+									<span>Получить консультацию<br> и расчет стоимости</span>
+
+									<span class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+									</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="why_we" id="why_we">
+					<div class="cont">
+						<div class="grid">
+							<div class="block_head">
+								<div class="title">Почему<br> нашим клиентам<br> <b>с нами выгодно</b></div>
+
+								<div class="desc">За 7 лет мы поняли, что клиентам важно — <b>быстрый старт, честная цена и результат без переделок.</b></div>
+							</div>
+
+							<div class="item item1">
+								<div class="name">Фиксированная смета</div>
+
+								<div class="desc">Учитываем грунт и все «подводные камни» заранее, фиксируем цену в договоре. <b>Никаких «доплатите за песок» и «тут оказался плывун» во время работ.</b></div>
+
+								<picture class="bg">
+									<img src="images/bg_why_we_item1.jpg" alt="" loading="lazy">
+								</picture>
+
+								<picture class="image">
+									<img src="images/why_we_item1_img.png" alt="" loading="lazy">
+								</picture>
+							</div>
+
+							<div class="item item2">
+								<div class="name">Ставим на совесть</div>
+
+								<div class="desc">Монтажники с опытом от 5 лет не экономят на якорении и подсыпках — делают так, чтобы система <b>работала десятилетиями,</b> а не развалилась через сезон.</div>
+							</div>
+
+							<div class="item item3">
+								<div class="name">Монтаж без очередей</div>
+
+								<div class="desc">6 бригад работают параллельно — назначаем ближайшую свободную дату, выезжаем часто на следующий день после звонка. <span>Пока конкуренты говорят «через две недели», мы уже ставим септик.</span></div>
+
+								<picture class="bg">
+									<img src="images/bg_why_we_item3.jpg" alt="" loading="lazy" class="cover">
+								</picture>
+							</div>
+
+							<div class="item item4">
+								<div class="name">Оборудование<br> в наличии</div>
+
+								<div class="desc"><b>Работаем напрямую с заводами</b> — популярные модели септиков всегда в наличии. Привозим и устанавливаем в день обращения, не заставляем ждать поставки</div>
+
+								<picture class="bg">
+									<img src="images/bg_why_we_item4.jpg" alt="" loading="lazy" class="cover">
+								</picture>
+
+								<div class="bg_shadow"></div>
+							</div>
+
+							<div class="item item5">
+								<div class="name">Гарантируем результат</div>
+
+								<div class="desc">Менеджеры 5-7 лет в нише, знают особенности каждого типа грунта в МО. Даем 1 год гарантии на монтаж — <span>все проблемы по нашей вине исправляем бесплатно</span></div>
+
+								<picture class="image">
+									<img src="images/why_we_item5_img.png" alt="" loading="lazy">
+								</picture>
+							</div>
+						</div>
+
+						<div class="bottom">
+							<div class="title">Убедитесь сами — <b>получите расчет под ваши условия</b></div>
+
+							<button class="calc_btn modal_btn" data-modal="calc_modal">
+								<span>Рассчитать стоимость</span>
+
+								<span class="icon">
+									<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+								</span>
+							</button>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="steps" id="steps">
+					<div class="data">
+						<div class="cont">
+							<div class="block_head center">
+								<div class="title"><b>Как мы работаем</b></div>
+
+								<div class="desc">От первого звонка до запуска системы —<br> понятный процесс <b>без сюрпризов.</b></div>
+							</div>
+
+							<div class="list">
+								<div class="step">
+									<div class="number"></div>
+
+									<div class="info">
+										<div class="name">Быстрый расчет</div>
+
+										<div class="desc"><button class="btn">Отвечаете на 3 простых вопроса</button> о количестве пользователей, режиме проживания и расстоянии от МКАД. Получаете предварительный расчет за 5 минут</div>
+									</div>
+								</div>
+
+								<div class="step">
+									<div class="number"></div>
+
+									<div class="info">
+										<div class="name">Выезд инженера</div>
+
+										<div class="desc">Специалист приезжает на участок в ближайшее удобное время — часто на следующий день. Осматривает место установки. Учитывая особенности участка, подбирает оптимальное решение и дает финальную смету.</div>
+									</div>
+								</div>
+
+								<div class="step">
+									<div class="number"></div>
+
+									<div class="info">
+										<div class="name">Договор и гарантии</div>
+
+										<div class="desc">Подписываем договор с зафиксированной ценой и технологией монтажа. Никаких изменений по ходу работы — все условия прописаны заранее, включая сроки и гарантийные обязательства.</div>
+									</div>
+								</div>
+
+								<div class="step">
+									<div class="number"></div>
+
+									<div class="info">
+										<div class="name">Монтаж за день</div>
+
+										<div class="desc">Привозим оборудование, готовим котлован, устанавливаем септик по схемам производителя. Подключаем все коммуникации, запускаем систему и проверяем работу — все за один рабочий день.</div>
+									</div>
+								</div>
+
+								<div class="step">
+									<div class="number"></div>
+
+									<div class="info">
+										<div class="name">Сдача объекта</div>
+
+										<div class="desc">Передаем паспорта оборудования, акт выполненных работ и подробную инструкцию по эксплуатации. Объясняем особенности работы вашей системы и что делать для долгой службы. С этого момента действует гарантия.</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="get_calc">
+								<div class="info">
+									<div class="title">Начните с бесплатного расчета — ответьте<br> на 3 вопроса</div>
+
+									<button class="btn modal_btn" data-modal="calc_modal">
+										<span>Рассчитать стоимость</span>
+
+										<span class="icon">
+											<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+										</span>
+									</button>
+								</div>
+
+								<picture class="image">
+									<img src="images/steps_get_calc_img.png" alt="" loading="lazy">
+								</picture>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="all_in_one" id="all_in_one">
+					<div class="cont">
+						<div class="block_head">
+							<div class="title"><b>Септик, скважина, водопровод</b> — закройте все вопросы в одном месте</div>
+
+							<div class="desc">Кроме септиков делаем все сопутствующие работы — от геологии до водоснабжения. <b>Вы получаете скидки и приоритет в очереди.</b></div>
+						</div>
+					</div>
+
+					<div class="data">
+						<div class="cont">
+							<div class="grid_row">
+								<div class="service">
+									<picture class="thumb">
+										<img src="images/all_in_one_service_thumb1.png" alt="" loading="lazy">
+									</picture>
+
+									<div class="name">Геология и документы</div>
+
+									<div class="desc">Геологические изыскания участка с бесплатным изучением грунта под будущий септик для правильного подбора оборудования. Топосъемка, межевание, технические планыдля получения разрешений.</div>
+
+									<button class="btn">
+										<span>Обсудить услугу</span>
+										<svg class="icon"><use xlink:href="images/sprite.svg#ic_arr_hor"></use></svg>
+									</button>
+								</div>
+
+								<div class="service">
+									<picture class="thumb">
+										<img src="images/all_in_one_service_thumb2.png" alt="" loading="lazy">
+									</picture>
+
+									<div class="name">Бурение скважин</div>
+
+									<div class="desc">Бурение с подачей спецтехники, установка труб, прокачка до чистой воды. Оформляем паспорт скважины.</div>
+
+									<button class="btn">
+										<span>Обсудить услугу</span>
+										<svg class="icon"><use xlink:href="images/sprite.svg#ic_arr_hor"></use></svg>
+									</button>
+								</div>
+
+								<div class="service">
+									<picture class="thumb">
+										<img src="images/all_in_one_service_thumb3.png" alt="" loading="lazy">
+									</picture>
+
+									<div class="name">Обустройство водоснабжения</div>
+
+									<div class="desc">Монтаж кессона, насоса, гидробака и автоматики под ключ. Подключение к дому с пуско-наладкой.</div>
+
+									<button class="btn">
+										<span>Обсудить услугу</span>
+										<svg class="icon"><use xlink:href="images/sprite.svg#ic_arr_hor"></use></svg>
+									</button>
+								</div>
+
+								<div class="service">
+									<picture class="thumb">
+										<img src="images/all_in_one_service_thumb4.png" alt="" loading="lazy">
+									</picture>
+
+									<div class="name">Дополнительно</div>
+
+									<div class="desc">Подключение к существующим трубам в доме, установка греющего кабеля. Любые земляные работы — котлованы и траншеи.</div>
+
+									<button class="btn">
+										<span>Обсудить услугу</span>
+										<svg class="icon"><use xlink:href="images/sprite.svg#ic_arr_hor"></use></svg>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="bottom">
+						<div class="cont">
+							<div class="your_advantages">
+								<div class="title">Ваши преимущества</div>
+
+								<div class="desc">При заказе септика — скидка на все дополнительные услуги и приоритет в очереди.</div>
+
+								<div class="exp">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_check2"></use></svg>
+
+									<div>Один подрядчик, одна гарантия на все работы</div>
+								</div>
+
+								<picture class="image">
+									<img src="images/all_in_one_your_advantages_img.png" alt="" loading="lazy">
+								</picture>
+							</div>
+
+							<div class="get_consult">
+								<div class="title">Узнайте стоимость комплексного решения для участка</div>
+
+								<button class="btn modal_btn" data-modal="consult_modal">
+									<span>Получить консультацию</span>
+
+									<span class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_arrow_hor"></use></svg>
+									</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="about_us">
+					<div class="data">
+						<div class="cont">
+							<section class="stats">
+								<div class="block_head center">
+									<div class="title"><b>О нас</b> в цифрах</div>
+								</div>
+
+								<div class="grid_row">
+									<div class="item">
+										<div class="icon">
+											<svg><use xlink:href="images/sprite.svg#ic_stats1"></use></svg>
+										</div>
+
+										<div class="name">За 7 лет работы установили около <span>10 000 септиков</span></div>
+
+										<div class="desc">Только в 2024 году — больше 1500.</div>
+									</div>
+
+									<div class="item">
+										<div class="icon">
+											<svg><use xlink:href="images/sprite.svg#ic_stats2"></use></svg>
+										</div>
+
+										<div class="name">Наш самый большой проект</div>
+
+										<div class="desc">База отдыха — 17 септиков разной производительности от домиков<br> до ресторана. Все системы работают<br> без сбоев с 2023 года.</div>
+									</div>
+
+									<div class="item">
+										<div class="icon">
+											<svg><use xlink:href="images/sprite.svg#ic_stats3"></use></svg>
+										</div>
+
+										<div class="name">География работ</div>
+
+										<div class="desc">Работаем по всем направлениям<br> от Москвы — везде, куда можем добраться и установить качественно.</div>
+									</div>
+								</div>
+							</section>
+
+							<div class="sep"></div>
+
+							<section class="gallery">
+								<div class="swiper">
+									<div class="block_head">
+										<div class="title"><b>Посмотрите примеры</b> наших работ в вашем районе</div>
+
+										<div class="swiper-controls">
+											<button class="swiper-button-prev">
+												<svg class="icon"><use xlink:href="images/sprite.svg#ic_arrow_hor"></use></svg>
+											</button>
+
+											<button class="swiper-button-next">
+												<svg class="icon"><use xlink:href="images/sprite.svg#ic_arrow_hor"></use></svg>
+											</button>
+										</div>
+									</div>
+
+									<div class="swiper-wrapper">
+										<div class="swiper-slide">
+											<a href="" class="item fancy_img" data-fancybox="gallery">
+												<picture class="image">
+													<!-- <img src="" alt="" loading="lazy" class="cover"> -->
+												</picture>
+											</a>
+										</div>
+
+										<div class="swiper-slide">
+											<a href="" class="item fancy_img" data-fancybox="gallery">
+												<picture class="image">
+													<!-- <img src="" alt="" loading="lazy" class="cover"> -->
+												</picture>
+											</a>
+										</div>
+
+										<div class="swiper-slide">
+											<a href="" class="item fancy_img" data-fancybox="gallery">
+												<picture class="image">
+													<!-- <img src="" alt="" loading="lazy" class="cover"> -->
+												</picture>
+											</a>
+										</div>
+
+										<div class="swiper-slide">
+											<a href="" class="item fancy_img" data-fancybox="gallery">
+												<picture class="image">
+													<!-- <img src="" alt="" loading="lazy" class="cover"> -->
+												</picture>
+											</a>
+										</div>
+
+										<div class="swiper-slide">
+											<a href="" class="item fancy_img" data-fancybox="gallery">
+												<picture class="image">
+													<!-- <img src="" alt="" loading="lazy" class="cover"> -->
+												</picture>
+											</a>
+										</div>
+									</div>
+								</div>
+							</section>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="our_responsibility" id="our_responsibility">
+					<div class="cont">
+						<div class="block_head">
+							<div class="title"><b>Ваши деньги под защитой,</b> а результат — под нашей ответственностью.</div>
+						</div>
+
+						<div class="items">
+							<div class="item">
+								<div class="name">
+									<span class="number"></span>
+									<span>Ваши деньги защищены</span>
+								</div>
+
+								<div class="desc">Договор с зафиксированной ценой, оплата по этапам. Платите только за выполненную работу.</div>
+							</div>
+
+							<div class="item">
+								<div class="name">
+									<span class="number"></span>
+									<span>Гарантия на монтаж</span>
+								</div>
+
+								<div class="desc">1 год гарантии на наши работы. Любые проблемы по нашей вине исправляем бесплатно.</div>
+							</div>
+
+							<div class="item">
+								<div class="name">
+									<span class="number"></span>
+									<span>Заводская гарантия</span>
+								</div>
+
+								<div class="desc">Гарантия по условиям производителей — корпус до 50 лет, электрооборудование 1-2 года.</div>
+							</div>
+
+							<div class="get_calc">
+								<div class="title">Получите гарантированный результат — закажите расчет</div>
+
+								<button class="btn modal_btn" data-modal="calc_modal">
+									<span>Рассчитать стоимость</span>
+
+									<span class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+									</span>
+								</button>
+							</div>
+
+							<picture class="image">
+								<img src="images/our_responsibility_items_img.png" alt="" loading="lazy">
+							</picture>
+						</div>
+
+						<div class="stocks">
+							<div class="block_head">
+								<div class="title"><b>Действующие акции</b></div>
+
+								<div class="desc">Дополнительные выгоды при заказе септика прямо сейчас.</div>
+							</div>
+
+							<div class="grid_row">
+								<div class="stock">
+									<div class="desc">При заказе монтажа септика получаете на выбор: бесплатную доставку оборудования на участок или дренажный насос в подарок.<br> <b>Экономия до 15 000 рублей.</b></div>
+								</div>
+
+								<div class="stock">
+									<div class="desc"><b>Фиксируем текущие цены на весь следующий строительный сезон.</b> Заключите договор сейчас — устанавливайте с 1 мая по зафиксированной стоимости без доплат за сезонное подорожание оборудования и работ.</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<picture class="bg">
+						<img src="images/bg_our_responsibility.png" alt="" loading="lazy">
+					</picture>
+				</section>
+
+
+				<section class="get_price" id="get_price">
+					<div class="cont">
+						<div class="block_head center">
+							<div class="title"><b>Узнайте стоимость</b><br> за 3 минуты</div>
+
+							<div class="desc">Ответьте на простые вопросы — получите расчет септика под ваши условия без звонков и навязывания.<br> <b>Что узнаете в расчете:</b></div>
+						</div>
+
+						<div class="data">
+							<div class="grid_row">
+								<div class="item">
+									<div class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_get_price1"></use></svg>
+									</div>
+
+									<div class="desc"><b>Подходящую</b> модель септика под количество пользователей и режим проживания.</div>
+								</div>
+
+								<div class="item">
+									<div class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_get_price2"></use></svg>
+									</div>
+
+									<div class="desc">Предварительную <b>стоимость оборудования и монтажа</b> с учетом расстояния от МКАД.</div>
+								</div>
+
+								<div class="item">
+									<div class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_get_price3"></use></svg>
+									</div>
+
+									<div class="desc"><b>Сроки выполнения работ</b> и возможные даты установки.</div>
+								</div>
+							</div>
+
+							<div class="get_calc">
+								<div class="title"><b>Рассчитайте стоимость септика</b> за 3 минуты</div>
+
+								<button class="btn modal_btn" data-modal="calc_modal">
+									<span>Рассчитать стоимость</span>
+
+									<span class="icon">
+										<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+									</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</section>
+			</div>
+
+
+			<footer>
+				<div class="data">
+					<div class="cont">
+						<div class="logo">
+							<img src="images/logo.png" alt="">
+						</div>
+
+						<div class="requisites">
+							<div>Наименование: ООО "ВЕЛЕС ГРАД"</div>
+							<div>ИНН: 7733452829</div>
+						</div>
+
+						<div class="privacy_policy_link">
+							<a href="/">Политика обработки<br> персональных данных</a>
+						</div>
+
+						<div class="contacts">
+							<div class="phone">
+								<a href="tel:+7 995 909 85 41">+7 995 909 85 41</a>
+							</div>
+
+							<div class="messengers">
+								<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
+								</a>
+
+								<a href="/" target="_blank" rel="noopener nofollow" class="whatsapp_link">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_whatsapp"></use></svg>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+
+
+			<picture class="botton_bg">
+				<img src="images/bg_bottom.jpg" alt="" loading="lazy">
+			</picture>
+		</div>
+
+
+		<section class="modal" id="consult_modal">
+			<div class="modal_title">Получите консультацию инженера</div>
+
+			<div class="modal_desc">Ответим на все вопросы, поможем с выбором септика и рассчитаем стоимость под ваш участок. <b>Перезвоним в течение 15 минут.</b></div>
+
+			<form action="" class="form">
+				<div class="line">
+					<div class="field">
+						<input type="text" name="" value="" class="input" placeholder="Ваше имя">
+					</div>
+				</div>
+
+				<div class="line">
+					<div class="field">
+						<input type="tel" name="" value="" class="input" placeholder="Ваш номер телефона">
+					</div>
+				</div>
+
+				<div class="line agree">
+					<div class="field">
+						<label class="checkbox">
+							<input type="checkbox" name="agree">
+
+							<div class="check">
+								<svg><use xlink:href="images/sprite.svg#ic_check"></use></svg>
+							</div>
+
+							<div>Я согласен на <a href="/" target="_blank">обработку персональных данных</a></div>
+						</label>
+					</div>
+				</div>
+
+				<div class="submit">
+					<button type="submit" class="submit_btn">
+						<span>Получить консультацию</span>
+
+						<span class="icon">
+							<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+						</span>
+					</button>
+				</div>
+			</form>
+		</section>
+
+
+		<section class="modal" id="calc_modal">
+			<div class="general">
+				<div class="modal_title small">Рассчитать стоимость за 3 шага</div>
+
+				<form action="" class="form swiper">
+					<div class="swiper-pagination"></div>
+
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<div class="question">Сколько человек будет пользоваться септиком?</div>
+
+							<div class="answers">
+								<div class="field">
+									<label>
+										<input type="radio" name="step1_answer">
+										<div>1–2 человека</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step1_answer">
+										<div>3–4 человека</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step1_answer">
+										<div>5–6 человек</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step1_answer">
+										<div>Более 6 человек</div>
+									</label>
+								</div>
+							</div>
+						</div>
+
+						<div class="swiper-slide">
+							<div class="question">Как часто планируете жить на участке?</div>
+
+							<div class="answers">
+								<div class="field">
+									<label>
+										<input type="radio" name="step2_answer">
+										<div>Постоянно (круглый год)</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step2_answer">
+										<div>Сезонно (дача, март-октябрь)</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step2_answer">
+										<div>Выходные и отпуска</div>
+									</label>
+								</div>
+							</div>
+
+							<button type="button" class="prev_btn">
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_arrow_hor"></use></svg>
+								<span>Предыдущий шаг</span>
+							</button>
+						</div>
+
+						<div class="swiper-slide last-slide">
+							<div class="question">Ваш участок от МКАД</div>
+
+							<div class="answers">
+								<div class="field">
+									<label>
+										<input type="radio" name="step3_answer">
+										<div>До 30 км</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step3_answer">
+										<div>30-100 км</div>
+									</label>
+								</div>
+
+								<div class="field">
+									<label>
+										<input type="radio" name="step3_answer">
+										<div>Более 100 км</div>
+									</label>
+								</div>
+							</div>
+
+							<button type="button" class="prev_btn">
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_arrow_hor"></use></svg>
+								<span>Предыдущий шаг</span>
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+
+			<div class="final">
+				<div class="modal_title small">Получите точный расчет стоимости</div>
+
+				<div class="modal_desc">Укажите ваши контакты — мастер получит ваши данные и рассчитает стоимость под ваши условия в течение 15 минут</div>
+
+				<form action="" class="form">
+					<div class="line">
+						<div class="field">
+							<input type="text" name="" value="" class="input" placeholder="Ваше имя">
+						</div>
+					</div>
+
+					<div class="line">
+						<div class="field">
+							<input type="tel" name="" value="" class="input" placeholder="Ваш номер телефона">
+						</div>
+					</div>
+
+					<div class="line agree">
+						<div class="field">
+							<label class="checkbox">
+								<input type="checkbox" name="agree">
+
+								<div class="check">
+									<svg><use xlink:href="images/sprite.svg#ic_check"></use></svg>
+								</div>
+
+								<div>Я согласен на <a href="/" target="_blank">обработку персональных данных</a></div>
+							</label>
+						</div>
+					</div>
+
+					<div class="submit">
+						<button type="submit" class="submit_btn">
+							<span>Получить расчет</span>
+
+							<span class="icon">
+								<svg><use xlink:href="images/sprite.svg#ic_calc"></use></svg>
+							</span>
+						</button>
+					</div>
+				</form>
+			</div>
+		</section>
+
+
+		<!-- Connecting javascript files -->
+		<script src="js/jquery-3.7.1.min.js"></script>
+		<script src="js/functions.js"></script>
+		<script src="js/swiper-bundle.min.js"></script>
+		<script src="js/fancybox.js"></script>
+		<script src="js/imask.js"></script>
+		<script src="js/scripts.js"></script>
+	</body>
+</html>
