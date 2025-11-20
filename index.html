@@ -34,6 +34,10 @@
 		<link rel="stylesheet" href="css/fancybox.css">
 		<link rel="stylesheet" href="css/styles.css">
 
+		<link rel="stylesheet" href="css/response_1023.css" media="print, (max-width: 1023px)">
+		<link rel="stylesheet" href="css/response_767.css" media="print, (max-width: 767px)">
+		<link rel="stylesheet" href="css/response_479.css" media="(max-width: 479px)">
+
 		<script>
 			const rootElement = document.documentElement;
 			const baseWidth = 1200;
@@ -56,6 +60,10 @@
 		<div class="wrap">
 			<div class="main">
 				<header>
+					<button class="close_btn">
+						<svg class="icon"><use xlink:href="images/sprite.svg#ic_close"></use></svg>
+					</button>
+
 					<div class="cont">
 						<div class="logo">
 							<img src="images/logo.png" alt="">
@@ -112,13 +120,23 @@
 
 
 				<section class="mob_header">
-					<div class="cont row">
+					<div class="cont">
 						<div class="logo">
-							<img src="images/logo.svg" alt="">
+							<img src="images/logo.png" alt="">
+						</div>
+
+						<div class="messengers">
+							<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
+							</a>
+
+							<a href="/" target="_blank" rel="noopener nofollow" class="whatsapp_link">
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_whatsapp"></use></svg>
+							</a>
 						</div>
 
 						<button class="mob_menu_btn">
-							<span></span>
+							<svg class="icon"><use xlink:href="images/sprite.svg#ic_menu"></use></svg>
 						</button>
 					</div>
 				</section>
@@ -220,6 +238,10 @@
 						<div class="data">
 							<div class="title"><span>Как не переплатить в два раза за септик</span> и избежать ремонта через 1 сезон</div>
 
+							<picture class="mob_image">
+								<img src="images/overpaying_img_mobile.jpg" alt="" loading="lazy">
+							</picture>
+
 							<div class="review">
 								<div class="head">
 									<picture class="photo">
@@ -262,7 +284,7 @@
 						</div>
 
 						<div class="overpay">
-							<div class="title">Почему<br> с нами выне <span>переплатите</span></div>
+							<div class="title">Почему<br> с нами вы не <span>переплатите</span></div>
 
 							<div class="items">
 								<div>
@@ -298,6 +320,10 @@
 					<div class="cont">
 						<div class="block_head small_m center">
 							<div class="title"><b>Выберите септик</b><br> под ваши потребности</div>
+
+							<div class="mob_icon">
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_swipe"></use></svg>
+							</div>
 						</div>
 
 						<div class="grid_row">
@@ -546,6 +572,11 @@
 								<div class="desc">Менеджеры 5-7 лет в нише, знают особенности каждого типа грунта в МО. Даем 1 год гарантии на монтаж — <span>все проблемы по нашей вине исправляем бесплатно</span></div>
 
 								<picture class="image">
+									<source
+										srcset="images/why_we_item5_img_mobile.png"
+										media="(max-width: 767px)"
+									>
+
 									<img src="images/why_we_item5_img.png" alt="" loading="lazy">
 								</picture>
 							</div>
@@ -814,6 +845,10 @@
 											<button class="swiper-button-next">
 												<svg class="icon"><use xlink:href="images/sprite.svg#ic_arrow_hor"></use></svg>
 											</button>
+										</div>
+
+										<div class="mob_icon">
+											<svg class="icon"><use xlink:href="images/sprite.svg#ic_swipe"></use></svg>
 										</div>
 									</div>
 

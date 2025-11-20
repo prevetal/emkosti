@@ -1,0 +1,863 @@
+@media print,
+(max-width: 1023px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+        --font_size_title_b: 32px;
+        --font_size_title: 24px;
+        --block_head_offset: 32px;
+        --block_head_offset_s: 24px;
+        --block_padding: 24px;
+        --outside_gap: 80px;
+        --border_radius_b: 30px;
+        --border_radius: 25px;
+        --border_radius_s: 16px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        position: fixed;
+        top: 0;
+        left: 100%;
+
+        display: flex;
+        overflow: auto;
+        flex-direction: column;
+
+        width: 300px;
+        height: 100%;
+        min-height: -moz-available;
+        min-height: -webkit-fill-available;
+        min-height:         fill-available;
+        padding: 20px 30px 30px;
+
+        z-index: 101;
+        transition: transform .3s linear;
+
+        background: rgba(0, 0, 0, .40);
+
+                backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        overscroll-behavior-y: contain;
+    }
+
+
+    header.show
+    {
+        transform: translateX(-100%);
+    }
+
+
+    header .close_btn
+    {
+        display: flex;
+    }
+
+
+    header .logo
+    {
+        display: none;
+    }
+
+
+    header .cont
+    {
+        padding: 0;
+
+        gap: 40px;
+    }
+
+
+    header .menu
+    {
+        width: 100%;
+        margin: 0;
+
+        gap: 20px;
+    }
+
+
+    header .menu_item
+    {
+        width: 100%;
+    }
+
+
+    header .menu_item + .menu_item
+    {
+        padding-top: 19px;
+
+        border-top: 1px solid rgba(255, 255, 255, .1);
+    }
+
+
+    header .menu_item .btn
+    {
+        font-size: var(--font_size_b);
+        font-weight: 400;
+
+        color: rgba(255, 255, 255, .6);
+    }
+
+
+    header .menu_item .btn:hover
+    {
+        color: var(--light_color);
+    }
+
+
+
+    header .contacts
+    {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+
+    header .contacts .phone
+    {
+        font-size: 20px;
+
+        color: var(--light_color);
+    }
+
+
+
+    header .contacts .messengers
+    {
+        justify-content: space-between;
+
+        width: 100%;
+
+        gap: var(--inner_gap_s);
+    }
+
+
+    header .contacts .messengers a
+    {
+        width: calc(50% - var(--inner_gap_s) / 2);
+        height: 45px;
+
+        color: rgba(255, 255, 255, .6);
+        background: rgba(255, 255, 255, .1);
+        box-shadow: none;
+    }
+
+
+    header .contacts .messengers .icon
+    {
+        width: 16px;
+        height: 16px;
+    }
+
+
+    header .contacts .messengers .tg_link .icon
+    {
+        width: 16px;
+        height: 15px;
+    }
+
+
+
+    /*-----------------
+        Mob. header
+    -----------------*/
+    .mob_header
+    {
+        display: block;
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        height: 816px;
+    }
+
+
+    .first_section .data
+    {
+        width: 468px;
+    }
+
+
+
+    .first_section .data .one_day
+    {
+        top: 120px;
+        right: 0;
+    }
+
+
+    .first_section .data .one_day img
+    {
+        width: 180px;
+        height: 103px;
+    }
+
+
+
+    .first_section .data .get_calc
+    {
+        margin-top: var(--inner_gap);
+        padding-inline: var(--inner_gap);
+
+        gap: var(--inner_gap);
+    }
+
+
+    .first_section .data .get_calc .calc_btn
+    {
+        padding-block: 10px;
+    }
+
+
+
+    .first_section .advantages
+    {
+        padding-inline: var(--inner_gap);
+
+        gap: 12px;
+    }
+
+
+
+    .first_section .count
+    {
+        top: 294px;
+        right: var(--cont_padding);
+
+        width: 148px;
+        margin-right: 0;
+    }
+
+
+    .first_section .count:before
+    {
+        top: -12px;
+        left: -20px;
+
+        width: calc(100% + 40px);
+        height: calc(100% + 24px);
+    }
+
+
+
+    .first_section .bg_advantages
+    {
+        right: var(--cont_padding);
+
+        margin-right: 0;
+    }
+
+
+
+    .first_section .bottom_image
+    {
+        top: 60px;
+
+        width: 1024px;
+    }
+
+
+
+    .first_section .bottom_gradient
+    {
+        top: 562px;
+
+        height: 400px;
+    }
+
+
+
+    /*----------------
+        Overpaying
+    ----------------*/
+    .overpaying
+    {
+        margin-bottom: 180px;
+    }
+
+
+    .overpaying:before
+    {
+        border-radius: 0 0 40px 40px;
+    }
+
+
+
+    .overpaying .image
+    {
+        align-self: center;
+
+        width: 280px;
+        margin-top: 0;
+    }
+
+
+
+    .overpaying .data
+    {
+        width: calc(100% - 328px);
+    }
+
+
+    .overpaying .review .text
+    {
+        padding-block: var(--inner_gap);
+        padding-inline: var(--inner_gap);
+    }
+
+
+
+    .overpaying .why_happend
+    {
+        margin-top: 60px;
+        padding-block: var(--block_padding);
+        padding-inline: 40px;
+    }
+
+
+    .overpaying .why_happend .title
+    {
+        width: 100%;
+        margin-bottom: var(--inner_gap);
+    }
+
+
+    .overpaying .why_happend .title br
+    {
+        display: none;
+    }
+
+
+    .overpaying .why_happend .items
+    {
+        flex-wrap: nowrap;
+
+        width: 100%;
+
+        gap: 8px;
+    }
+
+
+    .overpaying .why_happend .items > *:nth-child(1),
+    .overpaying .why_happend .items > *:nth-child(2),
+    .overpaying .why_happend .items > *:nth-child(3)
+    {
+        width: 100%;
+    }
+
+
+
+    .overpaying .overpay
+    {
+        margin-bottom: -100px;
+        padding-block: var(--block_padding);
+        padding-inline: 40px;
+    }
+
+
+    .overpaying .overpay .title
+    {
+        width: 100%;
+        margin-bottom: var(--inner_gap);
+    }
+
+
+    .overpaying .overpay .title br
+    {
+        display: none;
+    }
+
+
+    .overpaying .overpay .items
+    {
+        flex-wrap: nowrap;
+
+        width: 100%;
+
+        gap: 8px;
+    }
+
+
+    .overpaying .overpay .items > *:nth-child(1),
+    .overpaying .overpay .items > *:nth-child(2),
+    .overpaying .overpay .items > *:nth-child(3)
+    {
+        width: 100%;
+    }
+
+
+
+    /*--------------
+        Products
+    --------------*/
+    .products
+    {
+        margin-bottom: var(--outside_gap);
+    }
+
+
+    .products .grid_row
+    {
+        --count_per_line: 2;
+    }
+
+
+    .products .bottom_info
+    {
+        margin-top: var(--outside_gap);
+    }
+
+
+
+    .products .total_price
+    {
+        width: 100%;
+        padding-block: var(--block_padding);
+    }
+
+
+    .products .total_price .image
+    {
+        right: -24px;
+    }
+
+
+    .products .total_price .image img
+    {
+        height: 192px;
+    }
+
+
+
+    .products .get_calc
+    {
+        display: flex;
+        align-content: center;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+        width: 100%;
+        padding-block: var(--block_padding);
+
+        gap: 12px;
+    }
+
+
+    .products .get_calc .title
+    {
+        width: calc(100% - 300px);
+    }
+
+
+    .products .get_calc .btn
+    {
+        padding-block: 10px;
+    }
+
+
+
+    /*------------
+        Why we
+    ------------*/
+    .why_we
+    {
+        margin-bottom: var(--outside_gap);
+    }
+
+
+
+    .why_we .grid
+    {
+        height: 784px;
+    }
+
+
+    .why_we .block_head
+    {
+        width: calc(100% - 270px);
+    }
+
+
+    .why_we .item1
+    {
+        right: 0;
+
+        height: 408px;
+    }
+
+
+    .why_we .item2
+    {
+        top: 428px;
+        right: auto;
+        left: 0;
+
+        width: calc(100% - 270px);
+        height: 168px;
+    }
+
+
+    .why_we .item3
+    {
+        top: 240px;
+
+        width: calc(100% - 270px);
+        height: 168px;
+    }
+
+
+    .why_we .item4
+    {
+        top: 428px;
+
+        height: 356px;
+    }
+
+
+    .why_we .item5
+    {
+        width: calc(100% - 270px);
+        height: 168px;
+        padding-right: 40px;
+    }
+
+
+    .why_we .item5 .name,
+    .why_we .item5 .desc
+    {
+        width: 260px;
+    }
+
+
+    .why_we .item5 .image
+    {
+        width: 220px;
+    }
+
+
+
+    .why_we .bottom
+    {
+        margin-top: 60px;
+
+        gap: 16px;
+    }
+
+
+
+    /*-----------
+        Steps
+    -----------*/
+    .steps .data
+    {
+        padding-block: 60px var(--block_padding);
+
+        border-radius: 40px;
+    }
+
+
+
+    .steps .step
+    {
+        padding-block: 8px;
+        padding-inline: 40px;
+
+        border-radius: 40px;
+    }
+
+
+    .steps .step .number
+    {
+        width: 200px;
+
+        font-size: 125px;
+    }
+
+
+    .steps .step .info
+    {
+        width: calc(100% - 248px);
+        padding-block: 12px;
+
+        gap: 12px;
+    }
+
+
+
+    .steps .get_calc
+    {
+        width: 100%;
+        margin-top: 40px;
+        padding-block: 40px;
+        padding-inline: var(--block_padding);
+
+        border-radius: 40px;
+    }
+
+
+    .steps .get_calc .title
+    {
+        font-size: 20px;
+    }
+
+
+    .steps .get_calc .title br
+    {
+        display: none;
+    }
+
+
+    .steps .get_calc .image
+    {
+        left: var(--block_padding);
+
+        width: 316px;
+    }
+
+
+
+    /*----------------
+        All in one
+    ----------------*/
+    .all_in_one
+    {
+        margin-bottom: -60px;
+    }
+
+
+    .all_in_one .block_head .title
+    {
+        width: calc(100% - 324px);
+
+        font-size: 28px;
+        line-height: calc(100% + 10px);
+    }
+
+
+    .all_in_one .block_head .desc
+    {
+        width: 300px;
+        padding-block: var(--inner_gap);
+        padding-inline: var(--inner_gap);
+
+        line-height: calc(100% + 6px);
+    }
+
+
+    .all_in_one .data
+    {
+        width: 100%;
+        margin-inline: 0;
+    }
+
+
+    .all_in_one .grid_row
+    {
+        --count_per_line: 2;
+        --offset_h: var(--inner_gap);
+        --offset_v: var(--inner_gap);
+    }
+
+
+    .all_in_one .service
+    {
+        padding-block: 8px var(--block_padding);
+        padding-inline: var(--block_padding);
+    }
+
+
+    .all_in_one .your_advantages,
+    .all_in_one .get_consult
+    {
+        width: 632px;
+        padding-block: var(--block_padding);
+        padding-inline: var(--block_padding);
+    }
+
+
+    .all_in_one .your_advantages .image
+    {
+        width: 268px;
+    }
+
+
+
+    /*--------------
+        About us
+    --------------*/
+    .about_us
+    {
+        margin-bottom: var(--outside_gap);
+    }
+
+
+    .about_us .data
+    {
+        padding-block: 108px 80px;
+
+        border-radius: 40px;
+    }
+
+
+    .about_us .grid_row
+    {
+        --offset_h: var(--inner_gap_s);
+        --offset_v: var(--inner_gap_s);
+    }
+
+
+
+    /*-----------
+        Stats
+    -----------*/
+    .stats .item
+    {
+        padding-block: var(--block_padding);
+        padding-inline: var(--inner_gap);
+    }
+
+
+    .stats .item .desc
+    {
+        line-height: calc(100% + 6px);
+    }
+
+
+
+    /*-------------
+        Gallery
+    -------------*/
+    .gallery .block_head
+    {
+        margin-bottom: var(--cont_padding);
+    }
+
+
+    .gallery .swiper-slide
+    {
+        width: 319px;
+    }
+
+
+
+    /*------------------------
+        Our responsibility
+    ------------------------*/
+    .our_responsibility
+    {
+        overflow: hidden;
+
+        margin-bottom: var(--outside_gap);
+        padding-bottom: 40px;
+
+        border-radius: 0 0 40px 40px;
+    }
+
+
+    .our_responsibility:before
+    {
+        bottom: 40px;
+    }
+
+
+    .our_responsibility:after
+    {
+        height: 40px;
+
+        border-radius: 0 0 40px 40px;
+    }
+
+
+    .our_responsibility .cont > .block_head
+    {
+        width: calc(100% - 324px);
+    }
+
+
+    .our_responsibility .items
+    {
+        width: 314px;
+    }
+
+
+    .our_responsibility .items .image
+    {
+        top: 144px;
+        left: 100px;
+    }
+
+
+    .our_responsibility .get_calc
+    {
+        padding-block: var(--block_padding);
+    }
+
+
+    .our_responsibility .stocks
+    {
+        margin-top: var(--outside_gap);
+        padding-block: 40px;
+        padding-inline: 40px;
+
+        border-radius: 40px;
+    }
+
+
+    .our_responsibility .bg
+    {
+        bottom: -74px;
+    }
+
+
+
+    /*------------
+        Stocks
+    ------------*/
+    .stocks .stock
+    {
+        padding-block: var(--block_padding);
+        padding-inline: var(--block_padding);
+    }
+
+
+
+    /*---------------
+        Get price
+    ---------------*/
+    .get_price
+    {
+        margin-bottom: var(--outside_gap);
+    }
+
+
+    .get_price .item
+    {
+        padding-block: var(--inner_gap);
+    }
+
+
+    .get_price .get_calc
+    {
+        padding-block: 32px;
+        padding-inline: 68px;
+    }
+}

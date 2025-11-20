@@ -457,6 +457,39 @@ header
 }
 
 
+
+header .close_btn
+{
+    position: absolute;
+    top: 17px;
+    right: 30px;
+
+    display: none;
+    align-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    color: rgba(255, 255, 255, .3);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .05);
+    box-shadow: 0 3px 30px 0 rgba(0, 0, 0, .05);
+}
+
+
+header .close_btn .icon
+{
+    display: block;
+
+    width: 15px;
+    height: 15px;
+}
+
+
+
 header .cont
 {
     display: flex;
@@ -650,14 +683,14 @@ header .contacts .messengers .tg_link .icon
 -----------------*/
 .mob_header
 {
-    position: relative;
+    position: absolute;
     top: 0;
     left: 0;
 
     display: none;
 
     width: 100%;
-    padding-block: var(--inner_gap);
+    padding-block: 17px;
 
     z-index: 9;
 }
@@ -665,8 +698,10 @@ header .contacts .messengers .tg_link .icon
 
 .mob_header .cont
 {
+    display: flex;
     align-content: center;
     align-items: center;
+    flex-wrap: wrap;
     justify-content: space-between;
 }
 
@@ -688,8 +723,61 @@ header .contacts .messengers .tg_link .icon
 {
     display: block;
 
-    width: 100px;
-    height: 60px;
+    width: 88px;
+    height: 27px;
+}
+
+
+
+.mob_header .messengers
+{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+
+    gap: 5px;
+}
+
+
+.mob_header .messengers a
+{
+    position: relative;
+
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    text-decoration: none;
+
+    color: rgba(0, 0, 0, .2);
+    border-radius: 12px;
+    background: var(--light_color);
+    box-shadow: 0 3px 30px 0 rgba(0, 0, 0, .05);
+}
+
+
+.mob_header .messengers .icon
+{
+    display: block;
+
+    width: 13px;
+    height: 13px;
+}
+
+
+.mob_header .messengers .tg_link .icon
+{
+    display: block;
+
+    width: 12px;
+    height: 11px;
 }
 
 
@@ -702,46 +790,23 @@ header .contacts .messengers .tg_link .icon
     flex-wrap: wrap;
     justify-content: center;
 
-    width: 40px;
-    height: 40px;
-    margin-left: var(--inner_gap);
+    width: 35px;
+    height: 35px;
+    margin-left: 5px;
+
+    color: var(--primary_color);
+    border-radius: 12px;
+    background: var(--light_color);
+    box-shadow: 0 3px 30px 0 rgba(0, 0, 0, .05);
 }
 
 
-.mob_header .mob_menu_btn span
+.mob_header .mob_menu_btn .icon
 {
-    position: relative;
-
     display: block;
 
-    width: 24px;
-    height: 2px;
-
-    background: currentColor;
-}
-
-
-.mob_header .mob_menu_btn span:before,
-.mob_header .mob_menu_btn span:after
-{
-    position: absolute;
-    top: -8px;
-    left: 0;
-
-    display: block;
-
-    width: 100%;
-    height: 100%;
-
-    content: '';
-
-    background: currentColor;
-}
-
-
-.mob_header .mob_menu_btn span:after
-{
-    top: 8px;
+    width: 15px;
+    height: 12px;
 }
 
 
@@ -1493,7 +1558,7 @@ header .contacts .messengers .tg_link .icon
 
     width: fit-content;
     margin-top: 15px;
-    padding-block: 20px;
+    padding-block: var(--inner_gap);
     padding-inline: 18px 22px;
 
     border-radius: var(--border_radius);
@@ -1605,8 +1670,8 @@ header .contacts .messengers .tg_link .icon
     width: 230px;
     max-width: 100%;
     margin-top: 8px;
-    padding-block: 18px 20px;
-    padding-inline: 20px;
+    padding-block: 18px var(--inner_gap);
+    padding-inline: var(--inner_gap);
 
     gap: 13px;
 }
@@ -2027,6 +2092,27 @@ header .contacts .messengers .tg_link .icon
 }
 
 
+.overpaying .data .mob_image
+{
+    display: none;
+
+    width: 100%;
+    margin-bottom: 5px;
+
+    border-radius: 20px;
+}
+
+
+.overpaying .data .mob_image img
+{
+    display: block;
+
+    width: 100%;
+
+    border-radius: inherit;
+}
+
+
 .overpaying .review
 {
     display: flex;
@@ -2384,6 +2470,33 @@ header .contacts .messengers .tg_link .icon
 }
 
 
+.products .block_head .mob_icon
+{
+    display: none;
+    align-content: center;
+    align-items: center;
+    align-self: flex-end;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    color: #adb9c0;
+    border-radius: 15px;
+    background: rgba(211, 225, 233, .2);
+}
+
+
+.products .block_head .mob_icon .icon
+{
+    display: block;
+
+    width: 17px;
+    height: 16px;
+}
+
+
 .products .grid_row
 {
     --count_per_line: 4;
@@ -2541,6 +2654,12 @@ header .contacts .messengers .tg_link .icon
 {
     font-size: 10px;
     font-weight: 500;
+}
+
+
+.products .product .price .equipment .val
+{
+    color: #757524;
 }
 
 
@@ -3179,7 +3298,7 @@ header .contacts .messengers .tg_link .icon
 
 .steps .data
 {
-    margin-bottom: 80px;
+    margin-bottom: var(--outside_gap);
     padding-block: 61px 110px;
 
     border-radius: 60px;
@@ -3287,6 +3406,7 @@ header .contacts .messengers .tg_link .icon
     position: relative;
 
     width: 744px;
+    max-width: 100%;
     margin-inline: auto;
     margin-top: 50px;
     padding-block: 40px 48px;
@@ -3416,9 +3536,6 @@ header .contacts .messengers .tg_link .icon
     flex-wrap: wrap;
     justify-content: space-between;
 
-    width: 960px;
-    max-width: 100%;
-    margin-inline: auto;
     margin-bottom: var(--cont_padding_double);
 }
 
@@ -3652,6 +3769,12 @@ header .contacts .messengers .tg_link .icon
 }
 
 
+.all_in_one .your_advantages .exp .icon + *
+{
+    max-width: calc(100% - 23px);
+}
+
+
 .all_in_one .your_advantages .image
 {
     position: absolute;
@@ -3783,7 +3906,7 @@ header .contacts .messengers .tg_link .icon
 .about_us .sep
 {
     height: 1px;
-    margin-block: 80px 58px;
+    margin-block: var(--outside_gap) 58px;
 
     opacity: .1;
     background: #000;
@@ -3876,10 +3999,37 @@ header .contacts .messengers .tg_link .icon
 .gallery .block_head .title
 {
     width: 611px;
-    max-width: 100%;
+    max-width: calc(100% - 153px);
 
     font-size: 31px;
     line-height: calc(100% + 10px);
+}
+
+
+.gallery .block_head .mob_icon
+{
+    display: none;
+    align-content: center;
+    align-items: center;
+    align-self: flex-end;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    color: #adb9c0;
+    border-radius: 15px;
+    background: rgba(211, 225, 233, .2);
+}
+
+
+.gallery .block_head .mob_icon .icon
+{
+    display: block;
+
+    width: 17px;
+    height: 16px;
 }
 
 
@@ -4630,6 +4780,7 @@ footer
     position: relative;
 
     padding-block: 0 26px;
+    padding-inline: var(--block_padding);
 
     z-index: 2;
 }

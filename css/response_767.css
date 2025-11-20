@@ -1,0 +1,1089 @@
+@media (max-width: 767px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --cont_padding: 20px;
+        --font_size_title_b: 28px;
+        --font_size_title: 20px;
+        --font_size_title_s: 15px;
+        --block_head_offset: 24px;
+        --block_head_offset_s: 20px;
+        --block_padding: 20px;
+        --outside_gap: 68px;
+    }
+
+
+
+    /*----------------
+        Block head
+    ----------------*/
+    .block_head .desc
+    {
+        margin-top: 12px;
+
+        font-size: 12px;
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        height: auto;
+        margin-bottom: -189px;
+    }
+
+
+    .first_section .cont
+    {
+        height: 1139px;
+    }
+
+
+    .first_section .data
+    {
+        width: 100%;
+    }
+
+
+
+    .first_section .data .one_day
+    {
+        right: -8px;
+    }
+
+
+    .first_section .data .one_day img
+    {
+        width: 105px;
+        height: 60px;
+    }
+
+
+
+    .first_section .data .desc
+    {
+        padding-block: 9px 10px;
+        padding-inline: 10px 12px;
+
+        font-size: var(--font_size_m);
+
+        gap: 5px;
+    }
+
+
+    .first_section .data .desc .icon
+    {
+        width: 15px;
+        height: 15px;
+
+        border-radius: 4px;
+    }
+
+
+
+    .first_section .data .get_calc
+    {
+        position: relative;
+
+        margin-top: var(--inner_gap_s);
+        padding-bottom: 50px;
+
+        gap: 0;
+    }
+
+
+    .first_section .data .get_calc .info
+    {
+        width: calc(100% - 144px);
+    }
+
+
+    .first_section .data .get_calc .consult
+    {
+        position: absolute;
+        bottom: var(--inner_gap);
+        left: 0;
+
+        width: 100%;
+        padding-inline: var(--inner_gap);
+
+        text-align: center;
+    }
+
+
+
+    .first_section .advantages
+    {
+        width: 262px;
+        margin-inline: auto;
+        margin-top: 28px;
+    }
+
+
+
+    .first_section .count
+    {
+        top: auto;
+        right: auto;
+        bottom: 364px;
+        left: 50%;
+
+        width: 250px;
+
+        transform: translateX(-50%);
+        text-align: center;
+    }
+
+    .first_section .count:before
+    {
+        background: rgba(0, 0, 0, .75);
+    }
+
+
+
+    .first_section .clouds_image
+    {
+        left: 50%;
+
+        width: 1702px;
+
+        transform: translateX(-50%);
+    }
+
+
+
+    .first_section .bg_advantages
+    {
+        top: auto;
+        right: auto;
+        bottom: 316px;
+        left: 50%;
+
+        width: 262px;
+
+        transform: translateX(-50%);
+    }
+
+
+
+    .first_section .bottom_image
+    {
+        top: auto;
+        right: -40px;
+        bottom: 0;
+        left: auto;
+
+        width: 845px;
+
+        transform: none;
+    }
+
+
+
+    .first_section .bottom_gradient
+    {
+        top: auto;
+        bottom: 0;
+
+        height: 439px;
+    }
+
+
+
+    /*----------------
+        Overpaying
+    ----------------*/
+    .overpaying
+    {
+        margin-bottom: 320px;
+    }
+
+
+    .overpaying:before
+    {
+        border-radius: 0 0 var(--border_radius_b) var(--border_radius_b);
+    }
+
+
+
+    .overpaying .image
+    {
+        display: none;
+    }
+
+
+
+    .overpaying .data
+    {
+        width: 100%;
+    }
+
+
+
+    .overpaying .data .title
+    {
+        width: 100%;
+
+        font-size: 22px;
+        line-height: calc(100% + 10px);
+    }
+
+
+
+    .overpaying .data .mob_image
+    {
+        display: block;
+    }
+
+
+
+    .overpaying .review .head
+    {
+        font-size: 13px;
+        line-height: calc(100% + 4px);
+    }
+
+
+    .overpaying .review .head .photo
+    {
+        width: 40px;
+        height: 40%;
+    }
+
+
+    .overpaying .review .head .photo + div
+    {
+        width: calc(100% - 55px);
+    }
+
+
+
+    .overpaying .why_happend
+    {
+        margin-top: 72px;
+        padding-block: 30px;
+        padding-inline: 30px;
+
+        border-radius: 35px;
+    }
+
+
+    .overpaying .why_happend .title
+    {
+        font-size: 17px;
+        line-height: calc(100% + 7px);
+    }
+
+
+    .overpaying .why_happend .items
+    {
+        flex-wrap: wrap;
+
+        gap: var(--inner_gap_s);
+    }
+
+
+
+    .overpaying .overpay
+    {
+        margin-bottom: -254px;
+        padding-block: 30px;
+        padding-inline: 30px;
+
+        border-radius: 35px;
+    }
+
+
+    .overpaying .overpay .title
+    {
+        font-size: 17px;
+        line-height: calc(100% + 7px);
+    }
+
+
+    .overpaying .overpay .items
+    {
+        flex-wrap: wrap;
+
+        gap: var(--inner_gap_s);
+    }
+
+
+
+    /*--------------
+        Products
+    --------------*/
+    .products .block_head
+    {
+        display: flex;
+        align-content: flex-end;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+
+    .products .block_head .title
+    {
+        width: calc(100% - 60px);
+
+        font-size: 21px;
+        line-height: calc(100% + 9px);
+
+        text-align: left;
+    }
+
+
+    .products .block_head .mob_icon
+    {
+        display: flex;
+    }
+
+
+    .products .grid_row
+    {
+        display: block;
+        overflow: auto;
+
+        width: calc(100% + var(--cont_padding_double));
+        margin: 0 calc(var(--cont_padding) * -1);
+        padding: 28px var(--cont_padding) 0;
+
+        white-space: nowrap;
+
+        scroll-padding: 0 var(--cont_padding);
+        scroll-snap-type: x mandatory;
+        scrollbar-color: transparent transparent !important;
+        scrollbar-width: thin !important;
+    }
+
+
+    .products .grid_row::-webkit-scrollbar
+    {
+        display: none !important;
+
+        width: 0 !important;
+        height: 0 !important;
+
+        background-color: transparent !important;
+    }
+
+
+    .products .grid_row::-webkit-scrollbar-thumb
+    {
+        background-color: transparent !important;
+    }
+
+
+    .products .grid_row > *
+    {
+        display: inline-block;
+
+        width: 225px;
+        max-width: none;
+        margin: 0;
+
+        vertical-align: top;
+        white-space: normal;
+
+        scroll-snap-align: start;
+    }
+
+
+    .products .grid_row > * + *
+    {
+        margin-left: 16px;
+    }
+
+
+    .products .bottom_info
+    {
+        gap: var(--inner_gap);
+    }
+
+
+
+    .products .total_price
+    {
+        padding-block: 25px 225px;
+        padding-inline: 30px;
+
+        text-align: center;
+    }
+
+
+    .products .total_price .lock
+    {
+        justify-content: center;
+    }
+
+
+    .products .total_price .image
+    {
+        right: auto;
+        left: 50%;
+
+        transform: translateX(-56.5%);
+    }
+
+
+    .products .total_price .image img
+    {
+        height: 200px;
+    }
+
+
+
+    .products .get_calc
+    {
+        padding-block: 20px 40px;
+        padding-inline: 30px;
+
+        gap: 18px;
+    }
+
+
+    .products .get_calc .title
+    {
+        width: 100%;
+
+        text-align: center;
+    }
+
+
+    .products .get_calc .btn
+    {
+        width: 100%;
+    }
+
+
+
+    /*------------
+        Why we
+    ------------*/
+    .why_we .grid
+    {
+        height: auto;
+    }
+
+
+    .why_we .block_head
+    {
+        position: relative;
+
+        width: 100%;
+        margin-bottom: var(--block_head_offset);
+    }
+
+
+    .why_we .block_head .desc
+    {
+        display: none;
+    }
+
+
+    .why_we .item
+    {
+        position: relative;
+
+        width: 100%;
+        padding: 30px;
+    }
+
+
+    .why_we .item + .item
+    {
+        margin-top: var(--inner_gap);
+    }
+
+
+    .why_we .item1
+    {
+        height: auto;
+        padding-bottom: 222px;
+    }
+
+
+    .why_we .item2
+    {
+        top: 0;
+
+        width: 100%;
+        height: auto;
+    }
+
+
+    .why_we .item3
+    {
+        top: 0;
+
+        width: 100%;
+        height: auto;
+    }
+
+
+    .why_we .item4
+    {
+        top: 0;
+
+        height: auto;
+        padding-bottom: 196px;
+    }
+
+
+    .why_we .item5
+    {
+        width: 100%;
+        height: auto;
+        padding-bottom: 211px;
+    }
+
+
+
+    .why_we .item5 .image
+    {
+        top: auto;
+        bottom: -40px;
+
+        width: 100%;
+    }
+
+
+    .why_we .item5 .image img
+    {
+        filter: drop-shadow(0 22px 37px 0 rgba(0, 0, 0, .29));
+    }
+
+
+
+    .why_we .bottom
+    {
+        display: none;
+    }
+
+
+
+    /*-----------
+        Steps
+    -----------*/
+    .steps
+    {
+        padding-inline: 0;
+    }
+
+
+    .steps .data
+    {
+        padding-block: 40px 30px;
+
+        border-radius: 50px;
+    }
+
+
+
+    .steps .step
+    {
+        padding-block: 16px 30px;
+        padding-inline: var(--inner_gap);
+
+        text-align: center;
+
+        border-radius: var(--border_radius_b);
+    }
+
+
+    .steps .step .number
+    {
+        width: 100%;
+
+        font-size: 50px;
+    }
+
+
+    .steps .step .info
+    {
+        width: 100%;
+        padding-block: 0;
+    }
+
+
+    .steps .step .name
+    {
+        font-size: 17px;
+        line-height: calc(100% + 4px);
+    }
+
+
+
+    .steps .get_calc
+    {
+        padding-block: 30px 208px;
+        padding-inline: 40px;
+
+        border-radius: var(--border_radius_b);
+    }
+
+
+    .steps .get_calc .title
+    {
+        font-size: 17px;
+        line-height: calc(100% + 6px);
+
+        text-align: center;
+    }
+
+
+    .steps .get_calc .btn
+    {
+        width: 100%;
+    }
+
+
+    .steps .get_calc .image
+    {
+        right: 0;
+        left: auto;
+
+        width: 276px;
+    }
+
+
+
+    /*----------------
+        All in one
+    ----------------*/
+    .all_in_one
+    {
+        margin-bottom: -113px;
+    }
+
+
+
+    .all_in_one .block_head
+    {
+        margin-bottom: var(--inner_gap);
+    }
+
+
+    .all_in_one .block_head .title
+    {
+        width: 100%;
+
+        font-size: 22px;
+        line-height: calc(100% + 17px);
+    }
+
+
+    .all_in_one .block_head .desc
+    {
+        width: 100%;
+        margin-top: 28px;
+        padding-block: var(--inner_gap);
+        padding-inline: 30px;
+
+        font-size: 13px;
+        line-height: calc(100% + 9px);
+
+        text-align: center;
+    }
+
+
+    .all_in_one .grid_row
+    {
+        --count_per_line: 1;
+    }
+
+
+
+    .all_in_one .bottom
+    {
+        margin-top: 42px;
+    }
+
+
+
+    .all_in_one .your_advantages
+    {
+        width: 100%;
+        padding-block: 26px 201px;
+        padding-inline: 30px;
+    }
+
+
+    .all_in_one .your_advantages .image
+    {
+        right: auto;
+        left: 50%;
+
+        width: 280px;
+
+        transform: translateX(calc(-50% + 8px));
+    }
+
+
+
+    .all_in_one .get_consult
+    {
+        width: 100%;
+        padding-block: 25px 40px;
+        padding-inline: 40px;
+
+        gap: 18px;
+    }
+
+
+    .all_in_one .get_consult .title
+    {
+        width: 100%;
+
+        font-size: 17px;
+        line-height: calc(100% + 5px);
+
+        text-align: center;
+    }
+
+
+    .all_in_one .get_consult .btn
+    {
+        width: 100%;
+    }
+
+
+
+    /*--------------
+        About us
+    --------------*/
+    .about_us
+    {
+        padding-inline: 0;
+    }
+
+
+    .about_us .data
+    {
+        padding-block: 171px 70px;
+
+        border-radius: var(--border_radius_b);
+    }
+
+
+    .about_us .grid_row
+    {
+        --count_per_line: 1;
+        --offset_h: var(--inner_gap_s);
+        --offset_v: var(--inner_gap_s);
+    }
+
+
+
+    /*-----------
+        Stats
+    -----------*/
+    .stats .item
+    {
+        justify-content: center;
+
+        padding-block: 30px;
+        padding-inline: 30px;
+
+        text-align: center;
+
+        border-radius: 25px;
+    }
+
+
+    .stats .item .icon
+    {
+        margin-inline: auto;
+    }
+
+
+    .stats .item .name
+    {
+        font-size: 16px;
+        line-height: calc(100% + 5px);
+    }
+
+
+    .stats .item .desc
+    {
+        width: 100%;
+    }
+
+
+
+    /*-------------
+        Gallery
+    -------------*/
+    .gallery .block_head .title
+    {
+        width: calc(100% - 60px);
+        max-width: calc(100% - 60px);
+
+        font-size: 22px;
+        line-height: calc(100% + 12px);
+    }
+
+
+    .gallery .block_head .swiper-controls
+    {
+        display: none;
+    }
+
+
+    .gallery .block_head .mob_icon
+    {
+        display: flex;
+    }
+
+
+    .gallery .swiper-slide
+    {
+        width: 220px;
+    }
+
+
+    .gallery .item .image
+    {
+        aspect-ratio: 1 / 1.4864;
+    }
+
+
+
+    /*------------------------
+        Our responsibility
+    ------------------------*/
+    .our_responsibility
+    {
+        padding-bottom: 30px;
+
+        border-radius: 0 0 var(--border_radius_b) var(--border_radius_b);
+    }
+
+
+    .our_responsibility:before
+    {
+        bottom: 178px;
+    }
+
+
+    .our_responsibility:after
+    {
+        height: 178px;
+
+        border-radius: 0 0 var(--border_radius_b) var(--border_radius_b);
+    }
+
+
+    .our_responsibility .cont > .block_head
+    {
+        width: 100%;
+    }
+
+
+    .our_responsibility .cont > .block_head .title
+    {
+        font-size: 22px;
+        line-height: calc(100% + 11px);
+    }
+
+
+    .our_responsibility .items
+    {
+        width: 100%;
+    }
+
+
+    .our_responsibility .items .image
+    {
+        top: 100%;
+        left: 185px;
+
+        width: 455px;
+        height: 455px;
+        margin-top: -24px;
+    }
+
+
+    .our_responsibility .items .item,
+    .our_responsibility .get_calc
+    {
+        border-radius: var(--border_radius);
+    }
+
+
+    .our_responsibility .get_calc .btn
+    {
+        width: 100%;
+    }
+
+
+    .our_responsibility .stocks
+    {
+        margin-top: 330px;
+        padding-block: var(--inner_gap);
+        padding-inline: var(--inner_gap);
+
+        border-radius: var(--border_radius_b);
+    }
+
+
+    .our_responsibility .bg
+    {
+        bottom: 178px;
+
+        width: 890px;
+
+        transform: translateX(-42%);
+    }
+
+
+
+    /*------------
+        Stocks
+    ------------*/
+    .stocks .block_head .title
+    {
+        font-size: 25px;
+        line-height: calc(100% + 7px);
+    }
+
+
+    .stocks .grid_row
+    {
+        --count_per_line: 1;
+        --offset_h: var(--inner_gap_s);
+        --offset_v: var(--inner_gap_s);
+    }
+
+
+
+    /*---------------
+        Get price
+    ---------------*/
+    .get_price .block_head .title
+    {
+        font-size: 24px;
+    }
+
+
+    .get_price .block_head .desc br
+    {
+        display: none;
+    }
+
+
+    .get_price .grid_row
+    {
+        --count_per_line: 1;
+    }
+
+
+    .get_price .item
+    {
+        padding-block: var(--inner_gap) 25px;
+
+        text-align: center;
+    }
+
+
+
+    .get_price .item .icon
+    {
+        margin-inline: auto;
+    }
+
+
+    .get_price .get_calc
+    {
+        padding-block: 30px 41px;
+        padding-inline: 30px;
+
+        text-align: center;
+
+        gap: 18px;
+    }
+
+
+    .get_price .get_calc .title
+    {
+        width: 100%;
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer .data .cont
+    {
+        flex-direction: column;
+
+        padding-block: 26px 36px;
+
+        text-align: center;
+    }
+
+
+
+    footer .data .cont > *
+    {
+        order: 2;
+    }
+
+
+
+    footer .contacts
+    {
+        justify-content: center;
+        order: 1 !important;
+
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+
+    footer .contacts .messengers
+    {
+        justify-content: center;
+
+        width: 100%;
+
+        gap: var(--inner_gap_s);
+    }
+
+
+    footer .contacts .messengers a
+    {
+        width: calc(50% - var(--inner_gap_s) / 2);
+        height: 45px;
+    }
+
+
+    footer .contacts .messengers .icon
+    {
+        width: 16px;
+        height: 16px;
+    }
+
+
+    footer .contacts .messengers .tg_link .icon
+    {
+        width: 16px;
+        height: 15px;
+    }
+
+
+
+    footer .privacy_policy_link br
+    {
+        display: none;
+    }
+}

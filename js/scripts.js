@@ -136,16 +136,12 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 	// Mob. menu
-	$('.mob_header .mob_menu_btn').click((e) => {
+	$('.mob_header .mob_menu_btn, header .close_btn').click((e) => {
 		e.preventDefault()
 
 		$('.mob_header .mob_menu_btn').toggleClass('active')
 		$('body').toggleClass('lock')
 		$('header').toggleClass('show')
-
-		$('.mob_header .mob_menu_btn').hasClass('active')
-			? $('.overlay').fadeIn(300)
-			: $('.overlay').fadeOut(300)
 	})
 
 
@@ -171,6 +167,10 @@ document.addEventListener('DOMContentLoaded', function() {
 				e.preventDefault()
 
 				let anchor = element.getAttribute('data-anchor')
+
+				$('.mob_header .mob_menu_btn').toggleClass('active')
+				$('body').toggleClass('lock')
+				$('header').toggleClass('show')
 
 				document.getElementById(anchor).scrollIntoView({
 					behavior: 'smooth',
@@ -204,7 +204,7 @@ window.addEventListener('resize', function () {
 		if (!fakeResize2) {
 			fakeResize2 = true
 
-			if (windowW < 375) document.getElementsByTagName('meta')['viewport'].content = 'width=375, user-scalable=no'
+			if (windowW < 360) document.getElementsByTagName('meta')['viewport'].content = 'width=360, user-scalable=no'
 		} else {
 			fakeResize = false
 			fakeResize2 = true
